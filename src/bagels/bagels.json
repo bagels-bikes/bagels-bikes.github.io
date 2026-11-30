@@ -15,51 +15,51 @@
                 "date": "12/03"
             },
             {
-                "name": "TBD",
-                "title": "TBD",
-                "abstract": "TBD",
-                "date": "11/29"
+                "name": "Zach Mere",
+                "title": "The Nash problem",
+                "abstract": "Nash showed that families of arcs through the singular locus of a variety correspond to certain exceptional divisors appearing in resolutions of singularities. In this talk, we'll introduce the theory of arc spaces and discuss recent progress on understanding this correspondence.",
+                "date": "11/24"
             },
             {
-                "name": "TBD",
-                "title": "(MM/HK)P III",
-                "abstract": "TBD",
+                "name": "Liebo Pan",
+                "title": "Hyperkahler abundance conjecture",
+                "abstract": "In this talk, I will provide an introduction to hyperkähler manifolds and Lagrangian fibrations. I will then state the hyperkähler abundance conjecture (also known as the hyperkähler SYZ conjecture) and explain how it implies the existence of Lagrangian fibrations on compact hyperkähler manifolds. Finally, I will sketch the recent proof of hyperkähler abundance by Philip Engel and Mirko Mauri.",
                 "date": "10/29"
             },
             {
-                "name": "TBD",
-                "title": "(MM/HK)P II",
-                "abstract": "TBD",
+                "name": "Vince Dillon",
+                "title": "Flips, Flops, etc. An invitation to BCHM.",
+                "abstract": "Last week, Daniel introduced us to some of the basic notions of the minimal model program. This week, we'll discuss some slightly more modern tools in birational geometry: mostly the context and main results of the seminal paper BCHM.",
                 "date": "10/29"
             },
             {
-                "name": "TBD",
-                "title": "(MM/HK)P I",
-                "abstract": "TBD",
+                "name": "Daniel Apsley",
+                "title": "Motivation for the Minimal Model Program",
+                "abstract": "In this talk, I will motivate the modern minimal model program by reviewing classical (and some less classical) results on the birational geometry of algebraic surfaces. From this perspective, I will introduce and discuss the singularities that naturally arise in the minimal model program, illustrating them with surfaces as well as cones over projective varieties. Time permitting, I will also discuss adjunction theorems, which relate the singularities of a variety to those of a divisor.",
                 "date": "10/29"
             },
             {
-                "name": "TBD",
-                "title": "Commutative Algebraists IV",
-                "abstract": "TBD",
+                "name": "Kashif Khan",
+                "title": "Galois Categories and the Étale Fundamental Group",
+                "abstract": "Let X be a connected scheme, x a geometric point of X, and let G denote the étale fundamental group. Using Galois categories, we construct an equivalence of categories between finite locally constant sheaves of sets on the étale site of X and finite G-sets. Time permitting, we may give a Tanakkian category analog and possibly dive into higher étale fundamental groups.",
                 "date": "10/22"
             },
             {
-                "name": "TBD",
-                "title": "Commutative Algebraists III",
-                "abstract": "TBD",
+                "name": "Jorge Gaspar Lara",
+                "title": "Cartier's smoothness theorem",
+                "abstract": "In this (potentially short) talk, we will prove that if k is a field of characteristic zero and G is an affine algebraic group of finite type over k, then G is smooth over k. We will also discuss how this is false over prime characteristic and state smoothness of a Hopf subalgebra using Frobenius when k is perfect.",
                 "date": "10/08"
             },
             {
-                "name": "TBD",
-                "title": "Commutative Algebraists II",
-                "abstract": "TBD",
+                "name": "Gari Chua",
+                "title": "Discrepancies, Multiplier Ideals, and Log Canonical Thresholds",
+                "abstract": "A celebrated result of Hironaka states that given a variety X over a field of characteristic zero and an effective (Q- or R-)divisor D on X, there exists a smooth variety Y and a proper birational map f: Y -> X such that the union of f^* D and the exceptional divisor E is simple normal crossings. Singularities of the Minimal Model Program in characteristic zero are often characterized by the difference between the canonical divisors K_Y and K_X. More explicitly, we can write K_Y - f^* (K_X + D) = sum a_i E_i for some divisors E_i on Y and some real numbers a_i, which are called the discrepancies over X. The multiplier ideals keep track of this information, and the smaller the multiplier ideal is, the 'worse' the singularity of (X, D) is. These ideals also exhibit jumping behaviors, and the log canonical threshold is the first jumping number. In this talk, we explore all these concepts and compute simple examples.",
                 "date": "10/01"
             },
             {
-                "name": "TBD",
-                "title": "Commutative Algebraists I",
-                "abstract": "TBD",
+                "name": "Avery Bainbridge",
+                "title": "Tannakian Categories: a Neutral Introduction",
+                "abstract": "How can you recover an object from the objects that live on it? For instance, is a ring R uniquely determined by the category of modules over R? Is a scheme determined by its category of quasi-coherent sheaves? I will not answer these questions, but I will tackle the natural question of whether an (affine) algebraic group G is determined by the category of its representations Rep(G) on finite dimensional vector spaces. It turns out that if you include the tensor product as part of the structure of Rep(G), the answer is a resounding yes! But much more interestingly, this proof turns out to say that a lot of categories-with-tensor-product are the category of representations of an algebraic group, even if they didn't know it. \n\n In today's talk, I will explain this story for algebraic groups and generalize it to talk about neutral Tannakian categories, which are the natural categories in which one can do linear algebra. No categorical notions beyond abelian categories will be needed. Since I am speaking for the commutative algebraists, all schemes will be affine. If time permits, I will explain some applications near and dear to my heart, like differential Galois theory and motives.",
                 "date": "09/24"
             },
             {
