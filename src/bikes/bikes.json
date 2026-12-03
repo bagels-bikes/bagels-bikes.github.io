@@ -10,8 +10,8 @@
             },
             {
                 "name": "Ethan Morgan",
-                "title": "F-stuff 1",
-                "abstract": "",
+                "title": "Introduction to Tight Closure Theory",
+                "abstract": "In this talk, we'll introduce Frobenius closure and tight closure, two different closure operations on ideals in rings of characteristic p>0. We'll look at some examples of how these operations can expand ideals as well as cases where they coincide with the ideal itself. We will also introduce (weakly) F-regular and F-rational rings and discuss what nice properties such rings have.",
                 "date": "12/03"
             },
             {
