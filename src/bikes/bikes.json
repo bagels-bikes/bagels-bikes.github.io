@@ -4,8 +4,8 @@
         "talks": [
             {
                 "name": "Gari Chua",
-                "title": "F-stuff 2",
-                "abstract": "",
+                "title": "Almost B(e)C(o)Ming Tight Closure",
+                "abstract": "Continuing the talk last week, we now connect tight closure with BCM algebras and almost mathematics. Some properties of singularities in positive characteristic can be recontextualized using the perfection of a ring. We will see that the perfection is 'almost' a big Cohen-Macaulay (BCM) algebra, and that we can construct a BCM algebra from an almost BCM algebra. Finally, we will show that membership in the tight closure is equivalent to membership in the expansion of a BCM algebra. If time permits, we may also explore other types of closure used in mixed characteristic.",
                 "date": "12/10"
             },
             {
