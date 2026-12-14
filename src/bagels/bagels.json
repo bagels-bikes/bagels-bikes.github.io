@@ -3,15 +3,15 @@
         "name": "Fall 2026",
         "talks": [
             {
-                "name": "TBD",
-                "title": "TBD",
-                "abstract": "TBD",
+                "name": "Ethan Morgan",
+                "title": "Tight Closure and Vector Bundles",
+                "abstract": "On the cone over a smooth Fermat cubic, xyz lies in the tight closure of (x^2,y^2,z^2), even though it lies outside the ideal itself. How can we see this from the geometry of the curve? After briefly recalling Frobenius closure and tight closure, we'll use the relations among the generators of an ideal to construct its syzygy bundle. We'll see how the obstruction to ideal membership gives a sheaf cohomology class, and how following that class under Frobenius lets us work out the cubic example. We'll finish with a theorem of Brenner showing how strong semistability of the syzygy bundle gives a degree bound for tight closure.",
                 "date": "12/10"
             },
             {
-                "name": "TBD",
-                "title": "TBD",
-                "abstract": "TBD",
+                "name": "Brian Nugent",
+                "title": "Fujita's Conjecture",
+                "abstract": "We will talk about Fujita's conjecture, how it has been attacked in the past, and the recent proof of the first half of the conjecture. We will also learn about some classic tools like multiplier ideals, valuations and the delta invariant from the theory of K-stability.",
                 "date": "12/03"
             },
             {
